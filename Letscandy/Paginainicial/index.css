@@ -1,0 +1,277 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #fff8fc;
+    color: #59334f;
+}
+
+/* CABEÇALHO */
+
+header {
+    background: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 3px 15px rgba(200, 100, 160, 0.10);
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    color: #e85b9b;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #754666;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #e85b9b;
+}
+
+/* BANNER PRINCIPAL */
+
+.banner {
+    min-height: 480px;
+    padding: 65px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    background: linear-gradient(120deg, #ffe0ef, #f2dcff);
+}
+
+.banner-texto {
+    max-width: 550px;
+}
+
+.subtitulo {
+    color: #d64c91;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.banner h1 {
+    font-size: 45px;
+    line-height: 1.2;
+    margin: 15px 0;
+    color: #9e477b;
+}
+
+.banner p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 28px;
+}
+
+.botao {
+    display: inline-block;
+    background: #e85b9b;
+    color: white;
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background: #c83e80;
+    transform: translateY(-3px);
+}
+
+.banner-imagem img {
+    width: 100%;
+    max-width: 420px;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 30px;
+    box-shadow: 0 10px 25px rgba(150, 70, 120, 0.15);
+}
+
+/* DESTAQUES */
+
+.destaques {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.destaques h2 {
+    color: #c94d8e;
+    font-size: 32px;
+}
+
+.descricao {
+    color: #94748b;
+    margin: 10px 0 35px;
+}
+
+.produtos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.produto {
+    background: white;
+    padding: 18px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(180, 100, 150, 0.10);
+    transition: 0.3s;
+}
+
+.produto:hover {
+    transform: translateY(-8px);
+}
+
+.produto img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.produto h3 {
+    margin: 15px 0 8px;
+    color: #a7487e;
+}
+
+.produto p {
+    color: #947b8c;
+    font-size: 14px;
+    min-height: 45px;
+}
+
+.preco {
+    display: block;
+    color: #e34e91;
+    font-size: 20px;
+    font-weight: 700;
+    margin-top: 12px;
+}
+
+/* OFERTAS */
+
+.ofertas {
+    margin: 20px 8% 70px;
+    padding: 45px;
+    background: linear-gradient(120deg, #f7c6e0, #e7c9ff);
+    border-radius: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.oferta-tag {
+    background: white;
+    color: #d64c91;
+    padding: 7px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.ofertas h2 {
+    font-size: 30px;
+    color: #984477;
+    margin: 18px 0 10px;
+}
+
+.ofertas p {
+    margin-bottom: 25px;
+}
+
+.botao-oferta {
+    background: #a64c9a;
+}
+
+.botao-oferta:hover {
+    background: #813777;
+}
+
+.oferta-emoji {
+    font-size: 65px;
+}
+
+/* RODAPÉ */
+
+footer {
+    background: #9e477b;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+footer h2 {
+    margin-bottom: 10px;
+}
+
+footer p {
+    margin: 8px 0;
+}
+
+footer span {
+    display: block;
+    margin-top: 20px;
+    font-size: 12px;
+    opacity: 0.8;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .banner {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .banner h1 {
+        font-size: 34px;
+    }
+
+    .banner-imagem img {
+        height: 250px;
+    }
+
+    .produtos {
+        grid-template-columns: 1fr;
+    }
+
+    .ofertas {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 20px;
+    }
+}
